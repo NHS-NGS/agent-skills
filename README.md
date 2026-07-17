@@ -1,6 +1,6 @@
 # agent-skills
 
-Agent skills to be used for all eastgenomics work.
+A repository of skills for agents, focused on utility for NHS bioinformaticians.
 
 ## Skills
 
